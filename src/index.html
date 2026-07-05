@@ -2,7 +2,10 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fala AI</title>
     <link rel="stylesheet" href="styles.css" />
@@ -27,20 +30,32 @@
               <span class="record-label">Segurar para falar</span>
             </button>
           </div>
-          <p id="statusText" class="status-text">Aperte e segure para gravar seu áudio.</p>
+          <p id="statusText" class="status-text">
+            Aperte e segure para gravar seu áudio.
+          </p>
         </section>
 
         <section class="transcript-section">
           <div class="transcript-header">
             <h2>Texto</h2>
-            <button id="copyButton" class="ghost-button" type="button">Copiar</button>
+            <button id="copyButton" class="ghost-button" type="button">
+              Copiar
+            </button>
           </div>
-          <textarea id="transcriptArea" placeholder="Seu texto aparecerá aqui..."></textarea>
+          <textarea
+            id="transcriptArea"
+            placeholder="Seu texto aparecerá aqui..."
+          ></textarea>
         </section>
       </main>
 
       <footer class="panel footer-panel">
-        <p>Usa a API da OpenAI para transcrever o que você disser. <button id="openKeyModal" class="ghost-button" type="button">Adicionar chave</button></p>
+        <p>
+          Usa a API da OpenAI para transcrever o que você disser.
+          <button id="openKeyModal" class="ghost-button" type="button">
+            Adicionar chave
+          </button>
+        </p>
       </footer>
     </div>
 
@@ -48,7 +63,10 @@
     <div id="keyModal" class="modal hidden">
       <div class="modal-content">
         <h3>Chave da OpenAI</h3>
-        <p>Insira sua chave de API da OpenAI. Ela será armazenada com segurança no seu sistema.</p>
+        <p>
+          Insira sua chave de API da OpenAI. Ela será armazenada com segurança
+          no seu sistema.
+        </p>
         <input id="apiKeyInput" type="password" placeholder="sk-..." />
         <div class="modal-actions">
           <button id="saveKey" class="ghost-button">Salvar</button>
