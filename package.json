@@ -1,0 +1,56 @@
+{
+  "name": "fala-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicativo Electron para ditado e transcrição com OpenAI",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --linux --x64",
+    "test": "node --test"
+  },
+  "build": {
+    "appId": "com.falaai.app",
+    "productName": "Fala AI",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "src/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Utility"
+    },
+    "mac": {
+      "target": ["dmg"],
+      "category": "public.app-category.utilities"
+    },
+    "win": {
+      "target": ["nsis"],
+      "icon": null
+    }
+  },
+  "keywords": [
+    "electron",
+    "speech",
+    "transcription",
+    "openai",
+    "whisper"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.67.3"
+  },
+  "devDependencies": {
+    "electron": "^35.2.1",
+    "electron-builder": "^25.1.8"
+  }
+}
