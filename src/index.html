@@ -2,12 +2,12 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';"
-    />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fala AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -16,8 +16,8 @@
         <div class="brand-block">
           <div class="brand-mark">FA</div>
           <div>
-            <h1>Fala AI</h1>
-            <p>Ditado simples para desktop</p>
+            <h1>FALA AI</h1>
+            <p>DITADO SIMPLES PARA DESKTOP</p>
           </div>
         </div>
       </header>
@@ -25,53 +25,52 @@
       <main class="panel main-panel">
         <section class="speaker-section">
           <div class="speaker-shell">
+            <!-- Grades de alto-falante decorativas -->
+            <div class="grilles-row">
+              <div class="speaker-grille"></div>
+              <div class="speaker-grille"></div>
+            </div>
+
+            <!-- Toggle switch HOLD / TOGGLE -->
+            <div class="toggle-row" id="modeToggle">
+              <button class="toggle-option active" data-mode="hold">HOLD</button>
+              <button class="toggle-option" data-mode="toggle">TOGGLE</button>
+            </div>
+
+            <!-- Botão de gravação retangular -->
             <button id="recordButton" class="record-button" type="button">
-              <span class="record-icon"></span>
-              <span class="record-label">Segurar para falar</span>
+              <span class="record-dot"></span>
+              <span>SEGURAR PARA FALAR</span>
             </button>
           </div>
-          <p id="statusText" class="status-text">
-            Aperte e segure para gravar seu áudio.
-          </p>
+          <p id="statusText" class="status-text">Aperte e segure para gravar seu áudio.</p>
         </section>
 
         <section class="transcript-section">
           <div class="transcript-header">
-            <h2>Texto</h2>
-            <button id="copyButton" class="ghost-button" type="button">
-              Copiar
-            </button>
+            <h2>TEXTO</h2>
+            <button id="copyButton" class="ghost-button" type="button">COPIAR</button>
           </div>
-          <textarea
-            id="transcriptArea"
-            placeholder="Seu texto aparecerá aqui..."
-          ></textarea>
+          <textarea id="transcriptArea" placeholder="Seu texto aparecerá aqui..."></textarea>
         </section>
       </main>
 
       <footer class="panel footer-panel">
-        <p>
-          Usa a API da OpenAI para transcrever o que você disser.
-          <button id="openKeyModal" class="ghost-button" type="button">
-            Adicionar chave
-          </button>
-        </p>
+        <p>OPENAI API</p>
+        <button id="openKeyModal" class="ghost-button" type="button">CHAVE</button>
       </footer>
     </div>
 
     <!-- API Key Modal -->
     <div id="keyModal" class="modal hidden">
       <div class="modal-content">
-        <h3>Chave da OpenAI</h3>
-        <p>
-          Insira sua chave de API da OpenAI. Ela será armazenada com segurança
-          no seu sistema.
-        </p>
+        <h3>CHAVE DA OPENAI</h3>
+        <p>Insira sua chave de API da OpenAI. Ela será armazenada com segurança no seu sistema.</p>
         <input id="apiKeyInput" type="password" placeholder="sk-..." />
         <div class="modal-actions">
-          <button id="saveKey" class="ghost-button">Salvar</button>
-          <button id="cancelKey" class="ghost-button">Cancelar</button>
-          <button id="deleteKey" class="ghost-button">Remover chave</button>
+          <button id="saveKey" class="ghost-button">SALVAR</button>
+          <button id="cancelKey" class="ghost-button">CANCELAR</button>
+          <button id="deleteKey" class="ghost-button">REMOVER</button>
         </div>
       </div>
     </div>
