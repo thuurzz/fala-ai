@@ -2,12 +2,18 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fala AI</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -33,7 +39,9 @@
 
             <!-- Toggle switch HOLD / TOGGLE -->
             <div class="toggle-row" id="modeToggle">
-              <button class="toggle-option active" data-mode="hold">HOLD</button>
+              <button class="toggle-option active" data-mode="hold">
+                HOLD
+              </button>
               <button class="toggle-option" data-mode="toggle">TOGGLE</button>
             </div>
 
@@ -43,21 +51,30 @@
               <span>SEGURAR PARA FALAR</span>
             </button>
           </div>
-          <p id="statusText" class="status-text">Aperte e segure para gravar seu áudio.</p>
+          <p id="statusText" class="status-text">
+            Aperte e segure para gravar seu áudio.
+          </p>
         </section>
 
         <section class="transcript-section">
           <div class="transcript-header">
             <h2>TEXTO</h2>
-            <button id="copyButton" class="ghost-button" type="button">COPIAR</button>
+            <button id="copyButton" class="ghost-button" type="button">
+              COPIAR
+            </button>
           </div>
-          <textarea id="transcriptArea" placeholder="Seu texto aparecerá aqui..."></textarea>
+          <textarea
+            id="transcriptArea"
+            placeholder="Seu texto aparecerá aqui..."
+          ></textarea>
         </section>
       </main>
 
       <footer class="panel footer-panel">
         <p>OPENAI API</p>
-        <button id="openKeyModal" class="ghost-button" type="button">CHAVE</button>
+        <button id="openKeyModal" class="ghost-button" type="button">
+          CHAVE
+        </button>
       </footer>
     </div>
 
@@ -65,7 +82,10 @@
     <div id="keyModal" class="modal hidden">
       <div class="modal-content">
         <h3>CHAVE DA OPENAI</h3>
-        <p>Insira sua chave de API da OpenAI. Ela será armazenada com segurança no seu sistema.</p>
+        <p>
+          Insira sua chave de API da OpenAI. Ela será armazenada com segurança
+          no seu sistema.
+        </p>
         <input id="apiKeyInput" type="password" placeholder="sk-..." />
         <div class="modal-actions">
           <button id="saveKey" class="ghost-button">SALVAR</button>

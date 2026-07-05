@@ -38,7 +38,11 @@ function updateButtonLabel() {
     setStatus("MODO HOLD: aperte e segure para gravar.");
   } else {
     label.textContent = isRecording ? "PARAR GRAVACAO" : "INICIAR GRAVACAO";
-    setStatus(isRecording ? "Gravando... clique para parar." : "MODO TOGGLE: clique para iniciar.");
+    setStatus(
+      isRecording
+        ? "Gravando... clique para parar."
+        : "MODO TOGGLE: clique para iniciar."
+    );
   }
 }
 
@@ -49,7 +53,9 @@ modeToggle.addEventListener("click", (e) => {
   if (!btn || isRecording) return;
 
   recordingMode = btn.dataset.mode;
-  modeToggle.querySelectorAll(".toggle-option").forEach((b) => b.classList.remove("active"));
+  modeToggle
+    .querySelectorAll(".toggle-option")
+    .forEach((b) => b.classList.remove("active"));
   btn.classList.add("active");
   updateButtonLabel();
 });
